@@ -15,4 +15,6 @@ Public Class Dog
     Public Overrides Sub Speak()
         Console.WriteLine("Bark")
     End Sub
-End Class
+End Class## b) Differentiate overloading vs overriding.
+- Overloading: Same method name, different parameters within the same class.
+- Overriding: Child class changes the behaviour of a parent method.
