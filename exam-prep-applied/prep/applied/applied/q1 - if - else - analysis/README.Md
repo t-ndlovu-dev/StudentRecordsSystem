@@ -12,4 +12,6 @@
 ## Behavior when mark = 45
 - 45 >= 80 → False
 - 45 >= 50 → False
-- Executes Else block → prints "Fail".  
+- Executes Else block → prints "Fail".  - Executes Else block → prints "Fail".
+## Modification
+Added `ElseIf mark >= 80` branch to print "Distinction" for high marks, demonstrating multi‑branch conditional logic.
