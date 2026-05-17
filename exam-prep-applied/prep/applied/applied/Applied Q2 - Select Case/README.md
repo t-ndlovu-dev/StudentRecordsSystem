@@ -2,6 +2,11 @@
 
 ## Original Error
 - Missing `End Select`.## Output when grade = "B"
+## Correction
+- Added `End Select`.
+- Modified to accept "A+", "A", "A‑" as excellent grades.
+
+## Output when grade = "B"
 - Matches second case, prints "Good".
 
 
