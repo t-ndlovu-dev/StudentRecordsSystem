@@ -12,7 +12,6 @@
 ## Behavior when mark = 45
 - 45 >= 80 → False
 - 45 >= 50 → False
-- Executes Else block → prints "Fail".  - Executes Else block → prints "Fail".
 - Executes Else block → prints "Fail".
 
 
