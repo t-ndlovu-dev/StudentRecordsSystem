@@ -1,6 +1,6 @@
 # IT202 – VB.NET Programming Assignment
 
-**Student:** [Takunda Ndlovu]
+**Student:** [Takunda Ndlovu R244538H ]
 **Course:** Introduction to OOP using VB.NET (IT202)
 **Date:** 17 May 2026
 

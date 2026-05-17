@@ -15,7 +15,13 @@ Public Class Dog
     Public Overrides Sub Speak()
         Console.WriteLine("Bark")
     End Sub
-End Class## b) Differentiate overloading vs overriding.
+End Class
+
+
+## b) Differentiate overloading vs overriding.
 - Overloading: Same method name, different parameters within the same class.
-- Overriding: Child class changes the behaviour of a parent method.## c) Why is polymorphism important?
+- Overriding: Child class changes the behaviour of a parent method.
+
+
+## c) Why is polymorphism important?
 Polymorphism allows different objects to respond to the same method name in their own way, making code flexible and reusable. 
