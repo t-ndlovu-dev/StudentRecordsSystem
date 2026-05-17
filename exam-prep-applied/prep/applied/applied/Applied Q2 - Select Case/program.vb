@@ -11,4 +11,4 @@ Sub Main()
                 Console.WriteLine("Invalid")
         End Select
         Console.ReadLine()
-    End Sub
+    End Sub    
