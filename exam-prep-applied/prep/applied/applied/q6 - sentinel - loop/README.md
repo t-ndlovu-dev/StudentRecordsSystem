@@ -8,4 +8,8 @@
 - Added `name = Console.ReadLine()` inside the loop.
 
 ## How It Works
-- User types names; when they type "stop", the condition `name = "stop"` becomes True and the loop exits. 
+- User types names; when they type "stop", the condition `name = "stop"` becomes True and the loop exits.
+
+
+## Summary
+This demonstrates proper sentinel loop usage where the sentinel value ("stop") is checked immediately after reading input.  
